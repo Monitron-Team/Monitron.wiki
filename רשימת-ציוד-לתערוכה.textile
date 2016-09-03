@@ -2,6 +2,6 @@
 2. מסך + חיבור לחשמל + כבל HDMI ומתאם
 3. רמקולים + חיבור לחשמל
 4. 2 raspberry pi + חיבור לחשמל
-5. רכיבי raspbbery: wifi + memory
+5. רכיבי raspberry: wifi + memory
 6. מקלדת ועכבר
 7. פוסטר
